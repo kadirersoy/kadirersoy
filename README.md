@@ -60,19 +60,20 @@
     <td width="33%" valign="top">
       <h3 align="center">🌌 OGame Helper</h3>
       <p align="center">
-        <a href="https://github.com/kadirersoy/luckystrike-ogame-helper">
-          <img src="https://img.shields.io/badge/Userscript-Tampermonkey-f1e05a?style=flat-square" alt="Tampermonkey">
-          <img src="https://img.shields.io/badge/Language-JavaScript-F7DF1E?style=flat-square" alt="JS">
+        <a href="https://github.com/kadirersoy/LuckyStrike-OGame-Helper">
+          <img src="https://img.shields.io/github/v/release/kadirersoy/LuckyStrike-OGame-Helper?label=Release&color=f59e0b&style=flat-square" alt="OGame Helper Release">
+          <img src="https://img.shields.io/badge/Chrome_%2F_Edge-Manifest_V3-F7DF1E?style=flat-square" alt="Chrome / Edge Manifest V3">
         </a>
       </p>
-      <p><b>OGame evreni için kapsamlı tarayıcı içi analiz ve otomasyon paketi.</b></p>
+      <p><b>OGame için Gameforge kurallarına tam uyumlu, %100 oyuncu kontrollü Chrome &amp; Edge (Manifest V3) asistanı.</b></p>
       <ul>
-        <li>🛒 <b>Maliyet Sepeti:</b> Hedef bina/araştırmalar için anlık hammadde hesaplama.</li>
-        <li>🔭 <b>Galaxy Scanner:</b> Sistemlerdeki oyuncu, filo ve enkaz durum tarayıcısı.</li>
-        <li>🔍 <b>Player Finder:</b> Hedef oyuncuların koordinat ve aktivite keşfi.</li>
+        <li>🏗️ <b>Maliyet &amp; Filo Asistanları:</b> LF destekli Maliyet Sepeti, Maden Toplayıcı ve Postacı ile tek tuşla (Space) sevkiyat.</li>
+        <li>🧭 <b>Keşif &amp; Harabe Takibi:</b> Spiral rotalı 16. slot keşif planlayıcı, pasif harabe tarama ve GD kargo hesabı.</li>
+        <li>🌌 <b>Evren &amp; Tehdit Araçları:</b> Resmi XML API ile Galaxy Scanner, Player Finder, Sesli Tehdit Alarmı ve KM Hesap.</li>
+        <li>🌐 <b>Çift Dil &amp; Modern Arayüz:</b> Tam TR/ENG desteği, karanlık uzay teması, şeffaflık ayarı ve %100 yerel gizlilik.</li>
       </ul>
       <p align="center">
-        <a href="https://github.com/kadirersoy/luckystrike-ogame-helper"><b>Projeyi İncele →</b></a>
+        <a href="https://github.com/kadirersoy/LuckyStrike-OGame-Helper"><b>Projeyi İncele →</b></a>
       </p>
     </td>
   </tr>
