@@ -48,10 +48,10 @@
       </p>
       <p><b>Windows için modern, hafif sistem bakım, arındırma (Debloat) ve temizlik merkezi.</b></p>
       <ul>
-        <li>🧠 <b>Saf Standby RAM:</b> Aktif uygulamalara ve pagefile'a dokunmadan anlık bellek temizliği.</li>
-        <li>✨ <b>Windows Arındırma:</b> 47 çift yönlü ayar, canlı durum tespiti ve tek tıkla geri alma.</li>
-        <li>🧹 <b>Kalıntı Temizleyici:</b> Envanter korumalı tarama, otomatik Registry yedeği ve Hariç Tutulanlar.</li>
-        <li>📦 <b>Hazır Kurulum:</b> Native x64 MSI Setup ve tek dosya Taşınabilir (Portable) sürüm.</li>
+        <li>🔍 <b>20 Modül &amp; Dry-Run Analiz:</b> Silmeden önce tahmini alan hesabı, saf Standby RAM ve canlı <code>TR / EN</code> arayüz.</li>
+        <li>✨ <b>Debloat &amp; Başlangıç Yöneticisi:</b> 47 çift yönlü ayar, Görev Yöneticisi senkronlu başlangıç kontrolü ve tek tık geri alma.</li>
+        <li>🧹 <b>Kalıntı Temizleyici &amp; ⏰ Sessiz Bakım:</b> Geri Dönüşüm Kutusu koruması, Hariç Tutulanlar ve <code>--silent</code> Görev Zamanlayıcı.</li>
+        <li>📦 <b>Akıllı MSI &amp; Portable:</b> Yükseltmede otomatik kapatma + kısayol/simge senkronizasyonlu x64 MSI ve taşınabilir EXE.</li>
       </ul>
       <p align="center">
         <a href="https://github.com/kadirersoy/LuckyStrike-CoreCare"><b>Projeyi İncele →</b></a>
