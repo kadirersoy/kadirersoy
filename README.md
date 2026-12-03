@@ -22,8 +22,8 @@
     <td width="33%" valign="top">
       <h3 align="center">🖥️ CorePulse</h3>
       <p align="center">
-        <a href="https://github.com/kadirersoy/CorePulse">
-          <img src="https://img.shields.io/badge/Release-v1.0.1-brightgreen?style=flat-square" alt="v1.0.1">
+        <a href="https://github.com/kadirersoy/LuckyStrike-CorePulse">
+          <img src="https://img.shields.io/github/v/release/kadirersoy/LuckyStrike-CorePulse?label=Release&color=brightgreen&style=flat-square" alt="CorePulse Release">
           <img src="https://img.shields.io/badge/.NET_8-WebView2-512BD4?style=flat-square" alt=".NET 8">
         </a>
       </p>
@@ -35,25 +35,26 @@
         <li>📦 <b>Hazır Kurulum:</b> MSI Setup ve Taşınabilir (Portable) paket seçenekleri.</li>
       </ul>
       <p align="center">
-        <a href="https://github.com/kadirersoy/CorePulse"><b>Projeyi İncele →</b></a>
+        <a href="https://github.com/kadirersoy/LuckyStrike-CorePulse"><b>Projeyi İncele →</b></a>
       </p>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center">🧹 Windows CleanUP</h3>
+      <h3 align="center">🛡️ CoreCare</h3>
       <p align="center">
-        <a href="https://github.com/kadirersoy/LuckyStrike-Windows-CleanUP">
-          <img src="https://img.shields.io/badge/Language-C%23-239120?style=flat-square" alt="C#">
-          <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT">
+        <a href="https://github.com/kadirersoy/LuckyStrike-CoreCare">
+          <img src="https://img.shields.io/github/v/release/kadirersoy/LuckyStrike-CoreCare?label=Release&color=00d2ff&style=flat-square" alt="CoreCare Release">
+          <img src="https://img.shields.io/badge/C%23-WPF-239120?style=flat-square" alt="C# WPF">
         </a>
       </p>
-      <p><b>Windows için akıllı, yapılandırılabilir ve derin sistem bakım/temizlik aracı.</b></p>
+      <p><b>Windows için modern, hafif sistem bakım, arındırma (Debloat) ve temizlik merkezi.</b></p>
       <ul>
-        <li>🛡️ <b>Güvenli Temizlik:</b> Kritik sistem dosyalarına dokunmadan atık temizliği.</li>
-        <li>📊 <b>Çok Kademeli Loglama:</b> Gerçekleştirilen tüm eylemlerin ayrıntılı raporlanması.</li>
-        <li>⚙️ <b>Yüksek Performans:</b> Disk alanı kazanımı ve arka plan yükünü hafifletme.</li>
+        <li>🧠 <b>Saf Standby RAM:</b> Aktif uygulamalara ve pagefile'a dokunmadan anlık bellek temizliği.</li>
+        <li>✨ <b>Windows Arındırma:</b> 47 çift yönlü ayar, canlı durum tespiti ve tek tıkla geri alma.</li>
+        <li>🧹 <b>Kalıntı Temizleyici:</b> Envanter korumalı tarama, otomatik Registry yedeği ve Hariç Tutulanlar.</li>
+        <li>📦 <b>Hazır Kurulum:</b> Native x64 MSI Setup ve tek dosya Taşınabilir (Portable) sürüm.</li>
       </ul>
       <p align="center">
-        <a href="https://github.com/kadirersoy/LuckyStrike-Windows-CleanUP"><b>Projeyi İncele →</b></a>
+        <a href="https://github.com/kadirersoy/LuckyStrike-CoreCare"><b>Projeyi İncele →</b></a>
       </p>
     </td>
     <td width="33%" valign="top">
@@ -97,8 +98,8 @@
 ## 📊 GitHub İstatistikleri
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kadirersoy&show_icons=true&locale=tr&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kadirersoy&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=kadirersoy&show_icons=true&locale=tr&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kadirersoy&layout=compact&locale=tr&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </div>
 
 ---
