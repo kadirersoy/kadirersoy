@@ -61,8 +61,8 @@
       <h3 align="center">🌌 OGame Helper</h3>
       <p align="center">
         <a href="https://github.com/kadirersoy/LuckyStrike-OGame-Helper">
-          <img src="https://img.shields.io/github/v/release/kadirersoy/LuckyStrike-OGame-Helper?label=Release&color=f59e0b&style=flat-square" alt="OGame Helper Release">
-          <img src="https://img.shields.io/badge/Chrome_%2F_Edge-Manifest_V3-F7DF1E?style=flat-square" alt="Chrome / Edge Manifest V3">
+          <img src="https://img.shields.io/badge/Release-Private-f59e0b?style=flat-square" alt="Release Private">
+          <img src="https://img.shields.io/badge/Extension-MV3-F7DF1E?style=flat-square" alt="Extension MV3">
         </a>
       </p>
       <p><b>OGame için Gameforge kurallarına tam uyumlu, %100 oyuncu kontrollü Chrome &amp; Edge (Manifest V3) asistanı.</b></p>
