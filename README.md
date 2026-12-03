@@ -29,10 +29,10 @@
       </p>
       <p><b>Windows için modern, hafif ve modüler canlı donanım izleme merkezi.</b></p>
       <ul>
-        <li>⚡ <b>Gerçek Zamanlı Telemetri:</b> CPU, GPU, RAM, NVMe SSD, Ağ ve Soğutma sensörleri.</li>
-        <li>📱 <b>Duyarlı Tasarım:</b> Dikey (1080x1920) ve yatay ekranlara tam uyumlu HUD.</li>
-        <li>🪟 <b>Pop-out Pencereleri:</b> Bağımsız ayrılabilir donanım göstergeleri.</li>
-        <li>📦 <b>Hazır Kurulum:</b> MSI Setup ve Taşınabilir (Portable) paket seçenekleri.</li>
+        <li>⚡ <b>Canlı Ring 0 Telemetri:</b> CPU, GPU, RAM, Anakart, AIO/Fan, NVMe SSD ve Ağ sensörleri.</li>
+        <li>🪟 <b>Duyarlı &amp; Pop-out Mini HUD:</b> Modüler sensör kartları ve ikincil ekranlara ayrılabilir HUD.</li>
+        <li>🧠 <b>Saf &amp; Otomatik Standby RAM:</b> Aktif uygulamalara dokunmadan anlık ve <code>%</code> eşikli otomatik temizlik.</li>
+        <li>📦 <b>MSI &amp; Portable Paketler:</b> Otomatik yükseltmeli WiX MSI kurulum, sistem tepsisi ve taşınabilir ZIP.</li>
       </ul>
       <p align="center">
         <a href="https://github.com/kadirersoy/LuckyStrike-CorePulse"><b>Projeyi İncele →</b></a>
