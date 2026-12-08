@@ -24,15 +24,15 @@
       <p align="center">
         <a href="https://github.com/kadirersoy/LuckyStrike-CorePulse">
           <img src="https://img.shields.io/github/v/release/kadirersoy/LuckyStrike-CorePulse?label=Release&color=brightgreen&style=flat-square" alt="CorePulse Release">
-          <img src="https://img.shields.io/badge/.NET_8-WebView2-512BD4?style=flat-square" alt=".NET 8">
+          <img src="https://img.shields.io/badge/.NET_8-Pure_WPF-512BD4?style=flat-square" alt=".NET 8 Pure WPF">
         </a>
       </p>
-      <p><b>Windows için modern, hafif ve modüler canlı donanım izleme merkezi.</b></p>
+      <p><b>Sıfır Chromium, %100 çevrimdışı, hafif Saf C# + WPF canlı donanım izleme merkezi.</b></p>
       <ul>
-        <li>⚡ <b>Canlı Ring 0 Telemetri:</b> CPU, GPU, SMBIOS RAM, Anakart, AIO/Fan, NVMe SSD ve Ağ sensörleri.</li>
-        <li>🪟 <b>Oyun Otomatik HUD &amp; Pop-out:</b> Sabitlenebilir saydam overlay, <code>.exe</code> kural algılama ve otomatik polling.</li>
-        <li>🌡️ <b>Canlı Tepsi °C &amp; İlk 5 İşlem:</b> Görev çubuğunda canlı CPU/GPU °C ikonu, top 5 süreç izleme ve Standby RAM temizliği.</li>
-        <li>📊 <b>Grafik, CSV &amp; MSI/Portable:</b> 300 örnekli canlı grafikler, Markdown özet kopyalama, WiX MSI ve taşınabilir ZIP.</li>
+        <li>⚡ <b>Saf WPF &amp; Ring 0 Telemetri:</b> Sıfır tarayıcı yükü; CPU, GPU, SMBIOS RAM, Anakart, Fan/AIO, NVMe ve Ağ sensörleri.</li>
+        <li>🪟 <b>Oyun Otomatik HUD &amp; Pop-out:</b> Sabitlenebilir saydam WPF overlay, <code>.exe</code> algılama ve çerçeve içi <code>Alt/Ctrl+Scroll</code> zoom.</li>
+        <li>🌡️ <b>Tepsi °C &amp; İlk 5 İşlem:</b> Görev çubuğunda canlı CPU/GPU °C ikonu, top 5 süreç ve Standby RAM temizliği.</li>
+        <li>📊 <b>Zaman Bazlı Grafik &amp; Log:</b> 1–120 dk ayarlı tarihçe, 2 MB×2 döngüsel hata logu, tamponlu CSV ve MSI/Portable.</li>
       </ul>
       <p align="center">
         <a href="https://github.com/kadirersoy/LuckyStrike-CorePulse"><b>Projeyi İncele →</b></a>
